@@ -1,0 +1,60 @@
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="d19_014.jpg" width="480" height="300">
+    <box label="car" xtl="149.41" ytl="140.63" xbr="187.72" ybr="172.90" occluded="0" z_order="0" />
+    <box label="car" xtl="238.48" ytl="148.70" xbr="254.67" ybr="165.49" occluded="0" z_order="0" />
+    <box label="car" xtl="185.63" ytl="144.71" xbr="199.17" ybr="162.00" occluded="0" z_order="0" />
+  </image>
+  <image id="1" name="d19_016.jpg" width="480" height="300">
+    <box label="car" xtl="0.00" ytl="137.63" xbr="41.26" ybr="159.02" occluded="0" z_order="0" />
+    <box label="car" xtl="22.42" ytl="139.67" xbr="41.95" ybr="159.00" occluded="0" z_order="0" />
+  </image>
+  <image id="2" name="d19_017.jpg" width="480" height="300">
+    <box label="car" xtl="382.50" ytl="138.34" xbr="434.80" ybr="165.45" occluded="0" z_order="0" />
+    <box label="car" xtl="0.00" ytl="147.70" xbr="15.80" ybr="167.04" occluded="0" z_order="0" />
+  </image>
+  <image id="3" name="d19_057.jpg" width="480" height="300" />
+  <image id="4" name="d19_061.jpg" width="480" height="300" />
+  <image id="5" name="d19_071.jpg" width="480" height="300">
+    <box label="car" xtl="220.73" ytl="131.85" xbr="256.45" ybr="165.23" occluded="0" z_order="0" />
+  </image>
+  <image id="6" name="d19_073.jpg" width="480" height="300">
+    <box label="car" xtl="51.52" ytl="139.43" xbr="102.43" ybr="170.56" occluded="0" z_order="0" />
+    <box label="car" xtl="132.60" ytl="138.59" xbr="153.10" ybr="155.16" occluded="0" z_order="0" />
+  </image>
+  <image id="7" name="d19_131.jpg" width="480" height="300">
+    <box label="car" xtl="236.35" ytl="141.27" xbr="268.83" ybr="165.50" occluded="0" z_order="0" />
+    <box label="car" xtl="0.00" ytl="126.16" xbr="95.97" ybr="240.11" occluded="0" z_order="0" />
+    <box label="car" xtl="332.88" ytl="137.25" xbr="400.47" ybr="164.51" occluded="0" z_order="0" />
+  </image>
+  <image id="8" name="d19_138.jpg" width="480" height="300">
+    <box label="car" xtl="45.49" ytl="123.06" xbr="152.96" ybr="199.48" occluded="0" z_order="0" />
+    <box label="car" xtl="0.00" ytl="139.51" xbr="34.38" ybr="166.54" occluded="0" z_order="0" />
+    <box label="car" xtl="0.00" ytl="139.72" xbr="15.11" ybr="166.69" occluded="0" z_order="0" />
+  </image>
+  <image id="9" name="d19_149.jpg" width="480" height="300">
+    <box label="car" xtl="130.77" ytl="137.21" xbr="187.76" ybr="178.01" occluded="0" z_order="0" />
+    <box label="car" xtl="277.07" ytl="137.40" xbr="318.64" ybr="167.39" occluded="0" z_order="0" />
+    <box label="car" xtl="473.70" ytl="183.27" xbr="480.00" ybr="219.32" occluded="0" z_order="0" />
+  </image>
+  <image id="10" name="d19_193.jpg" width="480" height="300">
+    <box label="car" xtl="19.53" ytl="144.46" xbr="82.13" ybr="179.99" occluded="0" z_order="0" />
+    <box label="car" xtl="79.95" ytl="150.51" xbr="105.32" ybr="167.94" occluded="0" z_order="0" />
+    <box label="car" xtl="128.93" ytl="144.06" xbr="151.20" ybr="161.10" occluded="0" z_order="0" />
+  </image>
+  <image id="11" name="d19_199.jpg" width="480" height="300">
+    <box label="car" xtl="100.86" ytl="135.71" xbr="144.89" ybr="164.17" occluded="0" z_order="0" />
+  </image>
+  <image id="12" name="d19_211.jpg" width="480" height="300">
+    <box label="car" xtl="212.39" ytl="140.34" xbr="259.06" ybr="176.71" occluded="0" z_order="0" />
+    <box label="car" xtl="28.80" ytl="145.11" xbr="59.99" ybr="163.26" occluded="0" z_order="0" />
+    <box label="car" xtl="69.97" ytl="144.70" xbr="98.89" ybr="161.61" occluded="0" z_order="0" />
+  </image>
+  <image id="13" name="d19_215.jpg" width="480" height="300">
+    <box label="car" xtl="133.40" ytl="134.39" xbr="172.81" ybr="161.43" occluded="0" z_order="0" />
+  </image>
+  <image id="14" name="d19_240.jpg" width="480" height="300">
+    <box label="car" xtl="459.34" ytl="132.78" xbr="479.93" ybr="165.62" occluded="0" z_order="0" />
+    <box label="car" xtl="411.73" ytl="139.99" xbr="444.21" ybr="157.89" occluded="0" z_order="0" />
+  </image>
+</annotations>
